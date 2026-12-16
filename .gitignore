@@ -1,0 +1,62 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+coverage/
+.next/
+out/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE and editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.user
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Database backups and local data
+*.trn
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Uploaded private files
+uploads/
+storage/private/
+private_uploads/
+
+# OS files
+desktop.ini

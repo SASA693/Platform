@@ -1,0 +1,278 @@
+:root{
+  --bg:#0f172a;
+  --card:#0b1220;
+  --muted:#94a3b8;
+  --accent:#7c3aed;
+  --glass: rgba(255,255,255,0.04);
+  --radius:16px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;background:linear-gradient(180deg,#071028 0%, #071a2b 60%);color:#e6eef8}
+.app{min-height:100vh;display:flex;flex-direction:column}
+.header{display:flex;justify-content:space-between;align-items:center;padding:20px 32px}
+.logo{font-weight:700;font-size:20px;color:var(--accent)}
+nav .btn{margin-left:10px}
+.btn{background:transparent;border:0;padding:8px 14px;border-radius:10px;color:var(--muted);cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#00b4d8);color:white;font-weight:600}
+.btn.outline{border:1px solid rgba(255,255,255,0.06);padding:10px 16px}
+.btn.ghost{background:transparent;color:var(--muted)}
+.hero{display:flex;gap:40px;align-items:center;justify-content:center;flex:1;padding:40px}
+.hero-card{background:var(--card);padding:36px;border-radius:var(--radius);max-width:640px;box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+.hero-card h1{margin:0 0 12px 0;font-size:32px}
+.hero-card p{color:var(--muted);margin:0 0 18px}
+.actions{display:flex;gap:12px}
+.hero-illustration{width:320px;height:240px;display:flex;align-items:center;justify-content:center}
+.pill{width:220px;height:120px;border-radius:28px;background:linear-gradient(90deg,#7c3aed,#00b4d8);box-shadow:0 8px 30px rgba(124,58,237,0.25)}
+.footer{padding:20px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:800px){
+  .hero{flex-direction:column;padding:24px}
+  .hero-illustration{width:100%;height:160px}
+}
+.auth-card{display:flex;flex-direction:column;gap:8px;min-width:280px}
+.auth-card input,.auth-card select{padding:10px;border-radius:8px;border:1px solid #334155;background:#111a2e;color:#e6eef8}
+
+.admin-dashboard {
+  width: 100%;
+  min-width: 280px;
+  color: #e6eef8;
+}
+
+.admin-dashboard h1 {
+  margin-bottom: 8px;
+}
+
+.admin-dashboard > p {
+  color: var(--muted);
+}
+
+.admin-key-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.admin-key-box input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #111a2e;
+  color: white;
+}
+
+.admin-error {
+  color: #f87171 !important;
+}
+
+.admin-list {
+  margin-top: 30px;
+}
+
+.admin-list-header,
+.student-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.student-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 16px;
+}
+
+.student-card p {
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.student-actions {
+  justify-content: flex-start;
+  margin-top: 18px;
+}
+
+.admin-dashboard .btn {
+  cursor: pointer;
+}
+
+@media(max-width:600px) {
+  .admin-dashboard {
+    min-width: 0;
+  }
+
+  .student-actions .btn {
+    width: 100%;
+  }
+}
+
+
+.curriculum-manager {
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.curriculum-manager > .admin-list-header {
+  align-items: flex-start;
+}
+
+.curriculum-manager select,
+.curriculum-form input,
+.curriculum-form select,
+.curriculum-form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #111a2e;
+  color: #e6eef8;
+  font: inherit;
+}
+
+.curriculum-manager select {
+  max-width: 280px;
+}
+
+.curriculum-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+  padding: 18px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.025);
+}
+
+.curriculum-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: var(--muted);
+}
+
+.curriculum-form label:nth-child(3),
+.curriculum-form label:nth-child(4) {
+  grid-column: 1 / -1;
+}
+
+.curriculum-form button {
+  justify-self: start;
+}
+
+.curriculum-message {
+  color: #fbbf24 !important;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.curriculum-node-list {
+  margin-top: 24px;
+}
+
+.curriculum-node-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  margin-top: 10px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.035);
+}
+
+.curriculum-node-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.curriculum-node-row small,
+.lesson-progress-detail {
+  color: var(--muted);
+}
+
+.student-learning-dashboard {
+  display: grid;
+  gap: 26px;
+  width: 100%;
+}
+
+.student-course-list {
+  padding-right: 22px;
+}
+
+.curriculum-tree,
+.curriculum-children {
+  list-style: none;
+  padding-right: 18px;
+  margin: 12px 0;
+}
+
+.curriculum-item {
+  margin: 10px 0;
+  padding: 14px;
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.025);
+}
+
+.curriculum-item-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.curriculum-item-heading > div:first-child {
+  display: grid;
+  gap: 5px;
+}
+
+.curriculum-type {
+  color: #a78bfa;
+  font-size: 12px;
+}
+
+.curriculum-item p {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.completed-label {
+  color: #86efac;
+  white-space: nowrap;
+}
+
+.lesson-progress-detail {
+  display: block;
+  margin-top: 8px;
+}
+
+@media(max-width:600px) {
+  .curriculum-form {
+    grid-template-columns: 1fr;
+  }
+
+  .curriculum-form label:nth-child(3),
+  .curriculum-form label:nth-child(4) {
+    grid-column: auto;
+  }
+
+  .curriculum-node-row,
+  .curriculum-item-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .curriculum-manager select {
+    max-width: none;
+  }
+}
